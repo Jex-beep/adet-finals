@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class ApiService {
-  static const String baseUrl = 'http://26.170.43.209:3000/api';
+  static const String baseUrl = 'https://adet-finals.onrender.com/api';
 
   // ── CLINIC ───────────────────────────────────────────────────────────────
 
