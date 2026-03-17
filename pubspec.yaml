@@ -1,0 +1,42 @@
+name: final_project_adet_campass
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+  shared_preferences: ^2.3.5
+  firebase_core: ^4.5.0
+  firebase_messaging: ^16.1.2
+  flutter_local_notifications: 20.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/
+    - assets/background.png
+    - assets/onboarding1.png
+    - assets/onboarding2.png
+    - assets/menu/finance.png
+    - assets/menu/registrar.png
+    - assets/menu/admissions.png
+    - assets/menu/clinic.png
+    - assets/Clinicpic.png   
+    - assets/Registrarpic.png
+    - assets/Admissionspic.png
+    - assets/Financepic.png
+    - assets/icon1.png    
+    - assets/allset.png    
